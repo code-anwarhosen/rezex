@@ -1,9 +1,0 @@
-pyproject.toml
-readme.md
-rezex/__init__.py
-rezex/email.py
-rezex/phone.py
-rezex.egg-info/PKG-INFO
-rezex.egg-info/SOURCES.txt
-rezex.egg-info/dependency_links.txt
-rezex.egg-info/top_level.txt
